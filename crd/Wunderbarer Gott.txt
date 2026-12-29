@@ -48,6 +48,7 @@ Dem ich mein [Cmaj7]Leben anver - [G]trau'
 {comment: Instrumental 2}
 [||:][Cmaj7]        [|][Cmaj7]        [|][Em]           [|][Em]           [:||][Em]           [|]
 
+{repeat: Vers 1}
 
 CCLI Song # 7116299
 © 2018 DMMK

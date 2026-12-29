@@ -1,0 +1,42 @@
+{title: Wunderbar großer Erlöser}
+{artist: Dawn Rodgers, Eric Wyse, Jörg Swoboda}
+{key: C}
+{ccli_license: 757948}
+{ccli: 6018696}
+{copyright: 1989 Vine Ridge Music | Sweet Virginia Music}
+{footer: For use solely with the SongSelect® Terms of Use. All rights reserved. www.ccli.com}
+
+{comment: Vers 1}
+[C]Wunderbar [F/C]gro - [C]ßer [Dm/C]Er - [C]löser 
+[C/E]Heiland und [F]Ret - [C/E]ter [Dm]und [Gsus]Held [G][E/G#]
+[Am]Das hätte [Am/G]keiner ge - [F]dacht 
+Ein [C/G]Lamm trägt die [G7sus]Schuld [E/G#]der [Am]Welt 
+[F]Ja [F/A]ein [C/G]Lamm trägt die [Fmaj7/G]Schuld [G7]der [F/C]Welt [G/C][C][G/B]
+
+{comment: Chorus}
+[Am]Dir allein [Am/G]geben wir [F]Eh - [G]re [E/G#]
+[Am]Dich allein [Am/G]beten wir [F]an [G][E/G#]
+[Am]Du allein [C/G]heilst uns durch [F]Gnade 
+[C/G]Was sonst kein [G7sus]and - [E/G#]rer [Am]kann [F]o [F/A]nein 
+(1.) [C/G]Was sonst kein [Fmaj7/G]and - [G7]rer [C]kann [C2sus][C][F/C][Cmaj7][F/C][C][C2sus]
+(2.) [C/G]Was sonst kein [Fmaj7/G]and - [G7]rer [C]kann [C2sus][C][F/C][G/C][C2](Schluss) 
+
+{comment: Vers 2}
+[C]Schöpfer und [F/C]un - [C]ser [Dm/C]Er - [C]halter 
+[C/E]Heiliger [F]Geist [C/E]keh - [Dm]re [Gsus]ein [G][E/G#]
+[Am]Sind wir am [Am/G]Ende dann [F]hilf uns 
+[C/G]Sei uns der [G7sus]hel - [E/G#]le [Am]Schein 
+[F]Ja [F/A]dann [C/G]sei uns ein [Fmaj7/G]hel - [G7]ler [F/C]Schein [G/C][C][G/B]
+
+{comment: Vers 3}
+[C]Ewiger [F/C]lie - [C]ben - [Dm/C]der [C]Vater 
+[C/E]Gabst für uns [F]hin [C/E]dei - [Dm]nen [Gsus]Sohn [G][E/G#]
+[Am]Demutsvoll [Am/G]wolln wir uns [F]beugen 
+[C/G]Knien vor [G7sus]dei - [E/G#]nem [Am]Thron 
+[F]Ja [F/A]wir [C/G]knien vor [Fmaj7/G]dei - [G7]nem [F/C]Thron [G/C][C][G/B]
+
+
+CCLI Song # 6018696
+© 1989 Vine Ridge Music | Sweet Virginia Music
+For use solely with the SongSelect® Terms of Use. All rights reserved. www.ccli.com
+CCLI License # 757948
